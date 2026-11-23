@@ -26,7 +26,7 @@
 - **Description:** World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.
 
 ### [deusyu/harness-engineering](https://github.com/deusyu/harness-engineering)
-- **Description:** Harness Engineering 学习指南 — 从概念理解到独立实践的深度学习档案
+- **Description:** Harness Engineering（驭缰工程）中文学习档案：概念笔记、一手翻译与实践记录 · Chinese study archive
 
 ### [miuuyy/codex-chatgpt-web](https://github.com/miuuyy/codex-chatgpt-web)
 - **Description:** Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.
@@ -345,7 +345,7 @@
 ### [totara/totara-docker-dev](https://github.com/totara/totara-docker-dev)
 - **Description:** A docker setup to create a development environment for Totara Learn
 
-### [DrKLO/Telegram](https://github.com/DrKLO/Telegram)
+### [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
 - **Description:** Telegram for Android source
 
 ### [rymcu/forest](https://github.com/rymcu/forest)
@@ -466,7 +466,7 @@
 - **Description:** Fast, expressive styling for React. Server components, client components, streaming SSR, React Native—one API.
 
 ### [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter)
-- **Description:** A coding agent for open models like Kimi K3 and GLM 5.3
+- **Description:** A coding agent for open models like Kimi K3.1 and GLM 5.3
 
 ### [lydell/spacefn-win](https://github.com/lydell/spacefn-win)
 - **Description:** A Windows implementation of the SpaceFN keyboard layout.
