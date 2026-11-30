@@ -214,7 +214,7 @@
 ### [knightliao/disconf](https://github.com/knightliao/disconf)
 - **Description:** Distributed Configuration Management Platform(分布式配置管理平台)
 
-### [chen08209/FlClash](https://github.com/chen08209/FlClash)
+### [concord-net/FlClash](https://github.com/concord-net/FlClash)
 - **Description:** A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.
 
 ### [2dust/v2rayN](https://github.com/2dust/v2rayN)
@@ -418,7 +418,7 @@
 - **Description:** µGUI - Open Source GUI module for embedded systems
 
 ### [lvgl/lvgl](https://github.com/lvgl/lvgl)
-- **Description:** LVGL is a free, full-featured embedded UI library for devices from small MCUs to 3D-capable MPUs, enhanced by LVGL Pro, a professional editor and tooling.
+- **Description:** LVGL is a free, full-featured embedded UI library for small MCUs and 3D-capable MPUs, enhanced by LVGL Pro, a professional editor and tooling.
 
 ### [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
 - **Description:** real time face swap and one-click video deepfake with only a single image
@@ -764,7 +764,7 @@
 - **Description:** A lightweight relational database implementation in kotlin.
 
 ### [btraceio/btrace](https://github.com/btraceio/btrace)
-- **Description:** Production-safe dynamic tracing and diagnostics for Java applications—attach to live JVMs with no restart or recompilation.
+- **Description:** Trace a running JVM in one line: no restart, nothing left behind. Production-safe dynamic tracing for Java 8–27, with an MCP server for coding agents.
 
 ### [xiaojiaqi/deploy-microservices-to-a-Kubernetes-cluster](https://github.com/xiaojiaqi/deploy-microservices-to-a-Kubernetes-cluster)
 - **Description:** 如何将微服务部署在kubernetes集群之上
