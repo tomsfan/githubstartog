@@ -1,3 +1,9 @@
+### [FluentRead/FluentRead](https://github.com/FluentRead/FluentRead)
+- **Description:** An open-source browser extension for bilingual translation. 一款开源的浏览器双语翻译插件。
+
+### [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload)
+- **Description:** 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili
+
 ### [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)
 - **Description:** Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 
@@ -418,7 +424,7 @@
 - **Description:** µGUI - Open Source GUI module for embedded systems
 
 ### [lvgl/lvgl](https://github.com/lvgl/lvgl)
-- **Description:** LVGL is a free, full-featured embedded UI library for small MCUs and 3D-capable MPUs, enhanced by LVGL Pro, a professional editor and tooling.
+- **Description:** A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Use it directly in C, or go declarative with LVGL XML for AI integration, Figma import, live preview, and UI updates without reflashing.
 
 ### [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
 - **Description:** real time face swap and one-click video deepfake with only a single image
