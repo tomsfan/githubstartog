@@ -1,3 +1,9 @@
+### [mvalentsev/awesome-free-ai-coding](https://github.com/mvalentsev/awesome-free-ai-coding)
+- **Description:** 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.
+
+### [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic)
+- **Description:** 📚 《从零开始设计智能体》
+
 ### [FluentRead/FluentRead](https://github.com/FluentRead/FluentRead)
 - **Description:** An open-source browser extension for bilingual translation. 一款开源的浏览器双语翻译插件。
 
